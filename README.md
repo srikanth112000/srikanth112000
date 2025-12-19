@@ -1,50 +1,70 @@
-## Hi there 👋
-
-<!-- Profile Header -->
 <p align="right">
-  <img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile%20views&color=0e75b6&style=flat" alt="profile views" />
+  <img src="https://komarev.com/ghpvc/?username=Srikanth&style=flat-square&color=blue" alt="profile views"/>
+  <img src="https://visitor-badge.laobi.icu/badge?page_id=Sikanth.Srikanth" />
+</p>
+ <p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=30&pause=1000&color=36BCF7&center=true&vCenter=true&width=500&lines=Hi+there!+👋;I'm+Srikanth;Machine+Learning+Engineer;Open+Source+Enthusiast"/>
 </p>
 
-<h1 align="center">Open Source</h1>
 
-<p align="center">
-  <b>A passionate Machine Learning Engineer from India</b>
-</p>
 
-<h2 align="center">come to my interactive profi</h2>
+<h3 align="center">A passionate Machine learning Engineer  from India </h3>
 
 <br/>
 
-<!-- About / Status -->
-<p align="center">
-  🛰️ I’m currently working on <b>NLP and GenAI projects and Computer Vision</b><br/>
-  🌱 I’m currently learning <b>NLP, LlamaIndex, AWS</b><br/>
-  💬 Ask me about <b>Machine Learning, Deep Learning, NLP... or anything</b>
-</p>
+
 
 <p align="center">
-  <a href="https://github.com/YOUR_USERNAME">
-    visit my GitHub profile
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=2000&pause=1000&color=F7971E&center=true&vCenter=true&width=400&lines=Welcome+to+my+interactive+profile!"/>
+</p>
+
+<div align="center">
+ 
+ 🔭 I’m currently working on **NLP and GENAI Project and Computer vision**
+ 
+ 🌱 I’m currently learning **NLP,Lammaindex,AWS**
+
+💬 Ask me about **Machine learning ,Deep learning,NLP... or anything [here](https://github.com/srikanth112000)**
+
+⚡ Fun fact **Game of Thrones Night's Watch cloaks are made from Ikea rugs**
+
+ </div>
+ 
+<div align="center"> 
+  <a href="ksrikanth2000@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-333333?style=for-the-badge&logo=gmail&logoColor=red" />
   </a>
+  <a href="https://www.linkedin.com/in/Srikanth-9a5b78229/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank" />
+  </a>
+
+</div>
+
+ <hr/>
+ 
+<h2 align="center">⚒️ Languages-Frameworks-Tools ⚒️</h2>
+<br/>
+<div align="center">
+    <img src="https://skillicons.dev/icons?i=html,css,vscode,github,git,r" />
+    <img src="https://skillicons.dev/icons?i=python,javascript,mongodb,c,java,mysql,flask" /><br>
+</div>
+
+<br/>
+
+<hr/>
+<h2 align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=2000&pause=1000&color=36BCF7&center=true&vCenter=true&width=300&lines=GitHub+Stats+%26+Activity"/>
+</h2>
+<p align="center">
+  <img width=390 src="https://github-readme-streak-stats.herokuapp.com/?user=Srikanth&theme=react&border_radius=10" alt="streak stats"/>
+  <br/>
+  <img width=390 src="https://github-readme-stats.vercel.app/api?username=Srikanth&show_icons=true&theme=react&rank_icon=github&border_radius=10" alt="readme stats" />
+  <br/>
+  <img width=325 src="https://github-readme-stats.vercel.app/api/top-langs/?username=Srikanth&hide=HTML&langs_count=8&layout=compact&theme=react&border_radius=10" alt="top langs" />
+  
 </p>
 
-<!-- Tech Stack (optional) -->
-<br/>
-<h3 align="center">Tech Stack</h3>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" />
-  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white" />
-</p>
-
-<!-- GitHub Stats (optional) -->
-<br/>
-<h3 align="center">GitHub Stats</h3>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight" height="150" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight" height="150" />
+  <i>✨ Thank you for visiting my profile! ✨</i>
 </p>
